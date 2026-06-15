@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavithra M | Portfolio & Resume</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Devicon Icons (for coding logos) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress-bar" class="scroll-progress-bar"></div>
+
+    <!-- Background Gradient Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-accent">&lt;</span>Pavithra<span class="logo-accent">.M /&gt;</span>
+        </div>
+        <div class="nav-container" style="display: flex; align-items: center; gap: 1.5rem;">
+            <nav class="nav-links">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="resume.html" class="nav-link" target="_blank"><i class="fas fa-file-invoice"></i> Resume PDF</a>
+                <a href="#contact" class="nav-link btn-contact">Contact</a>
+            </nav>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme" style="background: transparent; border: none; color: var(--text-primary); cursor: pointer; font-size: 1.2rem; padding: 0.5rem; transition: var(--transition);">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="badge">Available for Roles (2026 Grad)</span>
+            <h1>Hi, I'm <span class="highlight">Pavithra M</span></h1>
+            <h2>I'm a <span id="typewriter" class="highlight"></span><span class="cursor">|</span></h2>
+            <p class="hero-subtitle">
+                Passionate about building scalable full-stack web applications and extracting actionable insights from data. Graduating from Annamalai University in 2026.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="resume.html" target="_blank" class="btn btn-secondary">
+                    <i class="fa-regular fa-file-pdf"></i> View & Print Resume
+                </a>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/pavithramathavan" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/pavithra-mathavan-930955310" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="mailto:pavithramathavan04@gmail.com" aria-label="Email"><i class="far fa-envelope"></i></a>
+                <a href="tel:+916383097538" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="visual-card-wrapper">
+                <div class="visual-card">
+                    <div class="code-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="file-name">developer.py</span>
+                    </div>
+                    <pre><code><span class="keyword">class</span> <span class="class-name">Developer</span>:
+    <span class="keyword">def</span> <span class="function-name">__init__</span>(<span class="variable-name">self</span>):
+        <span class="variable-name">self</span>.name = <span class="string">"Pavithra M"</span>
+        <span class="variable-name">self</span>.role = <span class="string">"CSE Graduate"</span>
+        <span class="variable-name">self</span>.skills = [
+            <span class="string">"Spring Boot"</span>, <span class="string">"React"</span>,
+            <span class="string">"Python"</span>, <span class="string">"SQL"</span>
+        ]
+
+    <span class="keyword">def</span> <span class="function-name">get_goal</span>(<span class="variable-name">self</span>):
+        <span class="keyword">return</span> <span class="string">"Solve real-world problems"</span></code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-text-card">
+                <h3>Building solutions with code and data</h3>
+                <p>
+                    I am a final-year **Computer Science and Engineering** student at **Annamalai University** with a strong foundation in modern software engineering principles. I enjoy bridges the gap between clean backend services (using Spring Boot) and interactive frontend user interfaces (using React).
+                </p>
+                <p>
+                    Additionally, my experience in data analysis using Python and Power BI enables me to approach development tasks with a data-driven perspective, creating applications that are not only functional but also aligned with business analytics.
+                </p>
+                <div class="info-meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Location:</span>
+                        <span class="meta-val">Tamil Nadu, India</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Education:</span>
+                        <span class="meta-val">B.E. CSE (2026)</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Grade:</span>
+                        <span class="meta-val">85% CGPA Equivalent</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-code"></i></div>
+                    <h4>Web Development</h4>
+                    <p>Building responsive and scalable full-stack web applications using Spring Boot, React, and MySQL.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h4>Data Analytics</h4>
+                    <p>Extracting insights, cleaning datasets, and designing rich business dashboards using Power BI and Python.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section" id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <!-- Card 1: Programming -->
+            <div class="skills-card">
+                <h3><i class="fas fa-terminal"></i> Programming</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="devicon-python-plain colored"></i> Python</span>
+                    <span class="skill-tag"><i class="devicon-cplusplus-plain colored"></i> C++</span>
+                    <span class="skill-tag"><i class="devicon-c-plain colored"></i> C</span>
+                    <span class="skill-tag"><i class="devicon-mysql-plain colored"></i> SQL</span>
+                    <span class="skill-tag"><i class="devicon-java-plain colored"></i> Java (Core)</span>
+                </div>
+            </div>
+            <!-- Card 2: Web Tech -->
+            <div class="skills-card">
+                <h3><i class="fas fa-laptop-code"></i> Web Technologies</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="devicon-spring-plain colored"></i> Spring Boot</span>
+                    <span class="skill-tag"><i class="devicon-spring-plain colored"></i> Spring MVC</span>
+                    <span class="skill-tag"><i class="devicon-react-original colored"></i> React</span>
+                    <span class="skill-tag"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                    <span class="skill-tag"><i class="devicon-html5-plain colored"></i> HTML5 / <i class="devicon-css3-plain colored"></i> CSS3</span>
+                    <span class="skill-tag"><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+                </div>
+            </div>
+            <!-- Card 3: Databases & Tools -->
+            <div class="skills-card">
+                <h3><i class="fas fa-database"></i> Databases & Tools</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag"><i class="devicon-mysql-plain colored"></i> MySQL</span>
+                    <span class="skill-tag">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="vertical-align: middle;">
+                            <path d="M19.5 0H16.5C15.67 0 15 0.67 15 1.5V22.5C15 23.33 15.67 24 16.5 24H19.5C20.33 24 21 23.33 21 22.5V1.5C21 0.67 20.33 0 19.5 0Z" fill="#F2C811"/>
+                            <path d="M12 7.5H9C8.17 7.5 7.5 8.17 7.5 9V22.5C7.5 23.33 8.17 24 9 24H12C12.83 24 13.5 23.33 13.5 22.5V9C13.5 8.17 12.83 7.5 12 7.5Z" fill="#F2B811"/>
+                            <path d="M4.5 15H1.5C0.67 15 0 15.67 0 16.5V22.5C0 23.33 0.67 24 1.5 24H4.5C5.33 24 6 23.33 6 22.5V16.5C6 15.67 5.33 15 4.5 15Z" fill="#E29E11"/>
+                        </svg> Power BI
+                    </span>
+                    <span class="skill-tag"><i class="devicon-git-plain colored"></i> Git & GitHub</span>
+                    <span class="skill-tag"><i class="devicon-vscode-plain colored"></i> VS Code</span>
+                    <span class="skill-tag"><i class="fas fa-file-code" style="color: #6366f1;"></i> NetBeans IDE</span>
+                    <span class="skill-tag"><i class="fa-regular fa-file-excel" style="color: #107c41;"></i> MS Excel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience / Timeline Section -->
+    <section class="experience section" id="experience">
+        <h2 class="section-title">Internship Experience</h2>
+        <div class="timeline">
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">June 2025</span>
+                    <h3>Data Analyst Intern</h3>
+                    <h4 class="company">Nextgen Solutions</h4>
+                    <ul class="experience-list">
+                        <li>Designed and deployed interactive **Power BI dashboards** to analyze business performance metrics, allowing stakeholder tracking.</li>
+                        <li>Wrote clean **SQL queries** and **Python scripts** (Pandas) to clean, merge, and transform unstructured raw data, improving report generation accuracy.</li>
+                        <li>Presented daily analytical summaries and worked closely with senior analysts to define KPIs.</li>
+                    </ul>
+                </div>
+            </div>
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                    <span class="timeline-date">June 2024</span>
+                    <h3>Web Developer Intern</h3>
+                    <h4 class="company">NLC India Limited</h4>
+                    <ul class="experience-list">
+                        <li>Assisted in developing web application modules using **Spring Boot** and **NetBeans IDE**.</li>
+                        <li>Configured responsive landing pages and user control panels utilizing **Bootstrap** and HTML/CSS.</li>
+                        <li>Participated in daily stand-up meetings and conducted basic unit testing for backend endpoints.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+            <!-- Project 1 -->
+            <div class="project-card">
+                <div class="project-image-placeholder">
+                    <i class="devicon-spring-plain colored" style="font-size: 4.5rem;"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Bulk E-mail Sender</h3>
+                    <p>A collaborative web application designed to handle efficient mass email delivery. Integrates Spring Boot configuration and a responsive Bootstrap dashboard to queue and manage notifications seamlessly.</p>
+                    <div class="project-tech">
+                        <span><i class="devicon-spring-plain colored"></i> Spring Boot</span>
+                        <span><i class="devicon-java-plain colored"></i> Java</span>
+                        <span><i class="devicon-bootstrap-plain colored"></i> Bootstrap</span>
+                        <span><i class="fas fa-file-code" style="color: #6366f1;"></i> NetBeans</span>
+                    </div>
+                    <div class="project-links" style="display: flex; gap: 1.5rem;">
+                        <a href="https://github.com/pavithramathavan" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                        <a href="#" class="project-link open-modal-btn" data-project="bulk-email"><i class="fas fa-info-circle"></i> Project Details</a>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="project-card">
+                <div class="project-image-placeholder sorting-visualizer-bg">
+                    <i class="devicon-react-original colored" style="font-size: 4.5rem;"></i>
+                </div>
+                <div class="project-info">
+                    <h3>Bubble Sort Visualizer</h3>
+                    <p>An interactive, web-based visualizer built to demonstrate the sorting mechanism of the Bubble Sort algorithm. Features adjustable speed controls, custom array generators, and step-by-step color highlighting.</p>
+                    <div class="project-tech">
+                        <span><i class="devicon-react-original colored"></i> React</span>
+                        <span><i class="devicon-javascript-plain colored"></i> JavaScript</span>
+                        <span><i class="devicon-html5-plain colored"></i> HTML5 / <i class="devicon-css3-plain colored"></i> CSS3</span>
+                    </div>
+                    <div class="project-links" style="display: flex; gap: 1.5rem;">
+                        <a href="https://github.com/pavithramathavan" target="_blank" class="project-link"><i class="fab fa-github"></i> Source Code</a>
+                        <a href="#" class="project-link open-modal-btn" data-project="sorting-visualizer"><i class="fas fa-info-circle"></i> Project Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section" id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="education-grid">
+            <div class="edu-card">
+                <div class="edu-icon"><i class="fas fa-university"></i></div>
+                <span class="edu-year">2022 - 2026</span>
+                <h3>B.E. Computer Science & Engineering</h3>
+                <p class="edu-inst">Annamalai University, Chidambaram</p>
+                <div class="edu-score">Score: <strong>85%</strong></div>
+            </div>
+            <div class="edu-card">
+                <div class="edu-icon"><i class="fas fa-school"></i></div>
+                <span class="edu-year">2020 - 2022</span>
+                <h3>Higher Secondary Certificate (HSC)</h3>
+                <p class="edu-inst">Saraswathi Matriculation Higher Secondary School, Kollidam</p>
+                <div class="edu-score">Score: <strong>81%</strong></div>
+            </div>
+            <div class="edu-card">
+                <div class="edu-icon"><i class="fas fa-award"></i></div>
+                <span class="edu-year">Passing Year: 2020</span>
+                <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                <p class="edu-inst">Saraswathi Matriculation Higher Secondary School, Kollidam</p>
+                <div class="edu-score">Score: <strong>79%</strong></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Extra Activities / Workshops -->
+    <section class="extra section">
+        <h2 class="section-title">Workshops & Activities</h2>
+        <div class="extra-grid">
+            <div class="extra-card">
+                <h3><i class="fas fa-certificate"></i> Workshops</h3>
+                <ul>
+                    <li><i class="far fa-check-circle"></i> Java Programming Workshop - Annamalai University</li>
+                    <li><i class="far fa-check-circle"></i> Employability Enhancement Training Programme - Annamalai University</li>
+                </ul>
+            </div>
+            <div class="extra-card">
+                <h3><i class="fas fa-keyboard"></i> Skills & Extracurriculars</h3>
+                <ul>
+                    <li><i class="far fa-check-circle"></i> Typewriting in English-Junior (Currently practicing)</li>
+                    <li><i class="far fa-check-circle"></i> Active GitHub contributor and open-source learner</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info-panel">
+                <h3>Let's collaborate!</h3>
+                <p>I am looking for software engineering, web development, or data analyst opportunities starting in 2026. Feel free to reach out to discuss job openings or collaborations.</p>
+                <div class="contact-details">
+                    <div class="detail-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:pavithramathavan04@gmail.com">pavithramathavan04@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+916383097538">+91 63830 97538</a></p>
+                        </div>
+                    </div>
+                    <div class="detail-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Tamil Nadu, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-panel">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                </form>
+                <div id="form-status" class="form-status"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Pavithra M. All rights reserved.</p>
+        <p>Built with Passion, HTML, CSS & JS.</p>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
